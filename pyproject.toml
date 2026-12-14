@@ -1,2 +1,11 @@
+[project]
+name = "payassured-it-management"
+version = "1.0.0"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "Flask>=3.1,<4",
+    "mysql-connector-python>=9.2,<10",
+]
+
 [tool.vercel]
 entrypoint = "app:app"
